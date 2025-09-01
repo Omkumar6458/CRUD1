@@ -1,0 +1,20 @@
+
+
+<web-app>
+    <!-- Welcome File -->
+    <welcome-file-list>
+        <welcome-file>home.html</welcome-file>
+    </welcome-file-list>
+
+
+ <servlet>
+        <servlet-name>controllerServlet</servlet-name>
+        <servlet-class>com.example.controller.ControllerServlet</servlet-class>
+    </servlet>
+
+    <!-- Map URLs ending with .do to your servlet -->
+    <servlet-mapping>
+        <servlet-name>controllerServlet</servlet-name>
+        <url-pattern>*.do</url-pattern>
+    </servlet-mapping>
+</web-app>
